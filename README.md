@@ -73,10 +73,11 @@ El proyecto seguirá las siguientes fases:
 - **Fase 1 (EDA):** Análisis exploratorio completado, verificación de integridad, auditoría de nulos/duplicados, análisis de la variable objetivo (`Malware`) y detección del hallazgo crítico del prefijo `VirusShare_`.
 - **Fase 2 (Data Cleaning):** Limpieza de datos completada, eliminación de columnas constantes, exclusión justificada de la columna identificativa `Name` para prevenir fugas de información (*data leakage*), y exportación del dataset optimizado `data/dataset_cleaned.csv`.
 - **Fase 3 (Feature Engineering):** Aislamiento de variables predictoras, división estratificada de los datos (*Train/Test Split*), escalado seguro mediante `StandardScaler` (evitando *data leakage*) y exportación estructurada de los conjuntos procesados en `data/fase_3/`.
+- **Fase 4 (Modelado y Entrenamiento):** Entrenamiento y comparativa de modelos base (Árbol de Decisión y Random Forest) con métricas adaptadas al desequilibrio de clases, análisis de importancia de variables (*feature importances* y *permutation importance* en *test*, destacando `TimeDateStamp` y atributos de cabecera PE).
 
 ### Próximos pasos
 
-- **Fase 4 (Modelado y Entrenamiento):** Selección de algoritmos de clasificación base (ej. Árboles de Decisión, Random Forest), definición de métricas de evaluación adaptadas al desequilibrio de clases, y entrenamiento inicial de los modelos.
+- **Fase 5 (Ajuste de Hiperparámetros y Validación):** Validación cruzada (*Cross-Validation*), optimización de hiperparámetros para reducir el sobreajuste, revisión del umbral de decisión (*threshold tuning*) y selección del modelo final para persistencia.
 
 ## Estructura inicial
 
